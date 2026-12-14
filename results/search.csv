@@ -1,0 +1,49 @@
+task,model,config,val_score
+category,KNN,"KNeighborsClassifier(algorithm='brute', weights='distance')",0.6433333333333333
+category,KNN,"KNeighborsClassifier(algorithm='brute', n_neighbors=17, weights='distance')",0.6633333333333333
+category,SVM,"LinearSVC(C=0.01, dual=False, max_iter=3000, random_state=42)",0.7
+category,SVM,"LinearSVC(C=1, dual=False, max_iter=3000, random_state=42)",0.6866666666666666
+category,Tree,"DecisionTreeClassifier(max_depth=6, min_samples_leaf=4, random_state=42)",0.6166666666666667
+category,Tree,"DecisionTreeClassifier(max_depth=14, min_samples_leaf=4, random_state=42)",0.6133333333333333
+category,Forest,"RandomForestClassifier(max_depth=8, n_estimators=35, random_state=42)",0.7166666666666667
+category,Forest,"RandomForestClassifier(max_depth=16, n_estimators=35, random_state=42)",0.7266666666666667
+category,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=5),                   max_samples=0.55, n_estimators=12, random_state=42)",0.7033333333333334
+category,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=10),                   max_samples=0.55, n_estimators=12, random_state=42)",0.6833333333333333
+category,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=7, random_state=42)",0.7666666666666667
+category,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=20, random_state=42)",0.7333333333333333
+onehot,KNN,"KNeighborsClassifier(algorithm='brute', weights='distance')",0.6433333333333333
+onehot,KNN,"KNeighborsClassifier(algorithm='brute', n_neighbors=17, weights='distance')",0.6633333333333333
+onehot,SVM,"LinearSVC(C=0.01, dual=False, max_iter=3000, random_state=42)",0.7
+onehot,SVM,"LinearSVC(C=1, dual=False, max_iter=3000, random_state=42)",0.6866666666666666
+onehot,Tree,"DecisionTreeClassifier(max_depth=6, min_samples_leaf=4, random_state=42)",0.5866666666666667
+onehot,Tree,"DecisionTreeClassifier(max_depth=14, min_samples_leaf=4, random_state=42)",0.5466666666666666
+onehot,Forest,"RandomForestClassifier(max_depth=8, n_estimators=35, random_state=42)",0.7033333333333334
+onehot,Forest,"RandomForestClassifier(max_depth=16, n_estimators=35, random_state=42)",0.7133333333333334
+onehot,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=5),                   max_samples=0.55, n_estimators=12, random_state=42)",0.6966666666666667
+onehot,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=10),                   max_samples=0.55, n_estimators=12, random_state=42)",0.67
+onehot,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=7, random_state=42)",0.7466666666666667
+onehot,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=20, random_state=42)",0.75
+multi,KNN,"KNeighborsClassifier(algorithm='brute', weights='distance')",0.6133333333333333
+multi,KNN,"KNeighborsClassifier(algorithm='brute', n_neighbors=17, weights='distance')",0.5433333333333333
+multi,SVM,"LinearSVC(C=0.01, dual=False, max_iter=3000, random_state=42)",0.63
+multi,SVM,"LinearSVC(C=1, dual=False, max_iter=3000, random_state=42)",0.6133333333333333
+multi,Tree,"DecisionTreeClassifier(max_depth=6, min_samples_leaf=4, random_state=42)",0.5966666666666667
+multi,Tree,"DecisionTreeClassifier(max_depth=14, min_samples_leaf=4, random_state=42)",0.63
+multi,Forest,"RandomForestClassifier(max_depth=8, n_estimators=35, random_state=42)",0.7466666666666667
+multi,Forest,"RandomForestClassifier(max_depth=16, n_estimators=35, random_state=42)",0.7433333333333333
+multi,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=5),                   max_samples=0.55, n_estimators=12, random_state=42)",0.68
+multi,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=10),                   max_samples=0.55, n_estimators=12, random_state=42)",0.67
+multi,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=7, random_state=42)",0.74
+multi,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=20, random_state=42)",0.7833333333333333
+binary,KNN,"KNeighborsClassifier(algorithm='brute', weights='distance')",0.319526627218435
+binary,KNN,"KNeighborsClassifier(algorithm='brute', n_neighbors=17, weights='distance')",0.34137622877519824
+binary,SVM,"LinearSVC(C=0.01, dual=False, max_iter=3000, random_state=42)",0.3339253996442665
+binary,SVM,"LinearSVC(C=1, dual=False, max_iter=3000, random_state=42)",0.33393177737832036
+binary,Tree,"DecisionTreeClassifier(max_depth=6, min_samples_leaf=4, random_state=42)",0.2532751091698137
+binary,Tree,"DecisionTreeClassifier(max_depth=14, min_samples_leaf=4, random_state=42)",0.21342512908728942
+binary,Forest,"RandomForestClassifier(max_depth=8, n_estimators=35, random_state=42)",0.346379647749011
+binary,Forest,"RandomForestClassifier(max_depth=16, n_estimators=35, random_state=42)",0.354322305228958
+binary,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=5),                   max_samples=0.55, n_estimators=12, random_state=42)",0.2980392156857978
+binary,Bagging,"BaggingClassifier(estimator=DecisionTreeClassifier(max_depth=10),                   max_samples=0.55, n_estimators=12, random_state=42)",0.2879719051794899
+binary,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=7, random_state=42)",0.35649546827744566
+binary,Boost,"HistGradientBoostingClassifier(early_stopping=False, max_iter=45,                                max_leaf_nodes=20, random_state=42)",0.36691410392314977
